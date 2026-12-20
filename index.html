@@ -780,7 +780,7 @@ $('#reset').addEventListener('click', ()=>{ state={q:'',cat:'',fmt:'',price:'',s
 
 /* ---------- start ---------- */
 function renderFan(){
-  const ids = ['B123','B005','B042','B200','B151'];
+  const ids = ['B123','B005','B054','B200','B151'];
   $('#fan').innerHTML = ids.map(byId).filter(Boolean).map((b,i)=>`<img src="${imgUrl(b)}" alt="" style="--i:${i-2}">`).join('');
 }
 (async function init(){
